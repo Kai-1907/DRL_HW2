@@ -9,9 +9,9 @@
 *   **懸崖區域**：起點與終點之間的底端格點，進入後會受到 -100 懲罰並回到起點。
 *   **獎勵機制**：每移動一步獲得 -1。
 *   **實驗參數**：
-    *   $\epsilon$-greedy 策略：$\epsilon = 0.1
-    *   學習率 (Learning Rate)：$\alpha = 0.1
-    *   折扣因子 (Discount Factor)：$\gamma = 0.9
+    *   $\epsilon$-greedy 策略：$\epsilon$ = 0.1
+    *   學習率 (Learning Rate)：$\alpha$ = 0.1
+    *   折扣因子 (Discount Factor)：$\gamma$ = 0.9
     *   訓練回合：500 回合
 
 ## 三、 演算法理論對比
@@ -30,7 +30,7 @@
 #### A. 原始訓練數據 (Original Training Performance)
 > ![Original Data](./before.jpg)
 *   **震盪分析**：**Q-Learning（紅線）** 的縱向震盪幅度與頻率明顯高於 **SARSA（綠線）**。
-*   **風險呈現**：紅線頻繁觸底（-100），這代表即使在收斂階段，Q-Learning 仍因為緊貼懸崖移動，極易受到 $\epsilon = 0.1 的隨機動作影響而墜落。
+*   **風險呈現**：紅線頻繁觸底（-100），這代表即使在收斂階段，Q-Learning 仍因為緊貼懸崖移動，極易受到 $\epsilon$ = 0.1 的隨機動作影響而墜落。
 
 #### B. 平滑處理數據 (Smoothed Performance)
 > ![Smoothed Data](./after.jpg)
@@ -44,7 +44,7 @@
 ---
 
 ## 五、 結論要求解答
-1.  **收斂較快的方法**：Q-learning 在尋找最短路徑的速度上較具優勢，但在獎勵穩定性上，SARSA 較快達到平穩高分[cite: 1]。
+1.  **收斂較快的方法**：Q-learning 在尋找最短路徑的速度上較具優勢，但在獎勵穩定性上，SARSA 較快達到平穩高分。
 2.  **較穩定法的方法**：**SARSA** 顯著較穩定。其 On-policy 的特性使其對環境中的隨機性與風險具備更強的適應力。
 3.  **情境選擇建議**：
     *   **選擇 Q-learning**：當錯誤代價極低，或是在完全離線的模擬器中訓練，且目標是極限效率時。
