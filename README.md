@@ -9,9 +9,9 @@
 *   **懸崖區域**：起點與終點之間的底端格點，進入後會受到 -100 懲罰並回到起點。
 *   **獎勵機制**：每移動一步獲得 -1。
 *   **實驗參數**：
-    *   $\epsilon$-greedy 策略：$\epsilon$ = 0.1
-    *   學習率 (Learning Rate)：$\alpha$ = 0.1
-    *   折扣因子 (Discount Factor)：$\gamma$ = 0.9
+    *   $\epsilon$-greedy 策略： $\epsilon$ = 0.1
+    *   學習率 (Learning Rate)： $\alpha$ = 0.1
+    *   折扣因子 (Discount Factor)： $\gamma$ = 0.9
     *   訓練回合：500 回合
 
 ## 三、 演算法理論對比
